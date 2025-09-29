@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfStudent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Student>
+		<MSSV>4110123</MSSV>
+		<TenLot>Nguyễn Văn</TenLot>
+		<Ten>An</Ten>
+		<NgaySinh>2001-02-20</NgaySinh>
+		<GioiTinh>true</GioiTinh>
+		<Lop>CTK41</Lop>
+		<SoCMND>123456789</SoCMND>
+		<SoDT>0901234567</SoDT>
+		<DiaChi>Đà Lạt</DiaChi>
+		<MonHocDK>
+			<string>Mạng máy tính</string>
+			<string>Lập trình CSDL</string>
+			<string>Đồ án cơ sở</string>
+		</MonHocDK>
+	</Student>
+
+	<Student>
+		<MSSV>4210456</MSSV>
+		<TenLot>Trần Thị</TenLot>
+		<Ten>Bình</Ten>
+		<NgaySinh>2002-02-25</NgaySinh>
+		<GioiTinh>false</GioiTinh>
+		<Lop>CTK42</Lop>
+		<SoCMND>234567891</SoCMND>
+		<SoDT>0912345678</SoDT>
+		<DiaChi>Bảo Lộc</DiaChi>
+		<MonHocDK>
+			<string>Hệ điều hành</string>
+			<string>Phương pháp NCKH</string>
+			<string>Lập trình trên thiết bị di động</string>
+			<string>An toàn và bảo mật hệ thống</string>
+		</MonHocDK>
+	</Student>
+
+	<Student>
+		<MSSV>4310789</MSSV>
+		<TenLot>Lê Hoàng</TenLot>
+		<Ten>Cường</Ten>
+		<NgaySinh>2003-10-20</NgaySinh>
+		<GioiTinh>true</GioiTinh>
+		<Lop>CTK43</Lop>
+		<SoCMND>345678912</SoCMND>
+		<SoDT>0923456789</SoDT>
+		<DiaChi>Đà Lạt</DiaChi>
+		<MonHocDK>
+			<string>Lập trình mạng</string>
+			<string>Đồ án cơ sở</string>
+			<string>Lập trình trên thiết bị di động</string>
+		</MonHocDK>
+	</Student>
+
+	<Student>
+		<MSSV>4410321</MSSV>
+		<TenLot>Phạm Gia</TenLot>
+		<Ten>Dung</Ten>
+		<NgaySinh>2003-06-20</NgaySinh>
+		<GioiTinh>false</GioiTinh>
+		<Lop>CTK44</Lop>
+		<SoCMND>456789123</SoCMND>
+		<SoDT>0934567890</SoDT>
+		<DiaChi>Nha Trang</DiaChi>
+		<MonHocDK>
+			<string>Mạng máy tính</string>
+			<string>Hệ điều hành</string>
+		</MonHocDK>
+	</Student>
+
+	<Student>
+		<MSSV>4510678</MSSV>
+		<TenLot>Hoàng Minh</TenLot>
+		<Ten>Em</Ten>
+		<NgaySinh>2005-09-02</NgaySinh>
+		<GioiTinh>true</GioiTinh>
+		<Lop>CTK45</Lop>
+		<SoCMND>567890123</SoCMND>
+		<SoDT>0945678901</SoDT>
+		<DiaChi>Đà Lạt</DiaChi>
+		<MonHocDK>
+			<string>Phương pháp NCKH</string>
+			<string>Lập trình CSDL</string>
+			<string>An toàn và bảo mật hệ thống</string>
+		</MonHocDK>
+	</Student>
+</ArrayOfStudent>

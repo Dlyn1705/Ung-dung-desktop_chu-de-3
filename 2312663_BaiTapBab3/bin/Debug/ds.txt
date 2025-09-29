@@ -1,0 +1,5 @@
+1810002;Nguyễn Văn;An;01/05/2003;1;CTK43;123456789;0901234567;Đà Lạt;Mạng máy tính,Lập trình CSDL,Đồ án cơ sở
+1910006;Trần Thị;Bình;15/02/2004;0;CTK44;234567891;0912345678;Bảo Lộc;Hệ điều hành,Phương pháp NCKH,Lập trình trên thiết bị di động,An toàn và bảo mật hệ thống
+1910004;Lê Hoàng;Cường;20/11/2003;1;CTK44;345678912;0923456789;Đà Lạt;Lập trình mạng,Đồ án cơ sở,Lập trình trên thiết bị di động
+2010009;Phạm Gia;Dung;12/09/2004;0;CTK45;456789123;0934567890;Nha Trang;Mạng máy tính,Hệ điều hành
+2210002;Hoàng Minh;Em;05/03/2003;1;CTK47;567890123;0945678901;Đà Lạt;Phương pháp NCKH,Lập trình CSDL,An toàn và bảo mật hệ thống

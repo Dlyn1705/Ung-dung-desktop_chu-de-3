@@ -1,0 +1,97 @@
+﻿[
+  {
+    "MSSV": "1810008",
+    "TenLot": "Nguyễn Văn",
+    "Ten": "An",
+    "NgaySinh": "01/05/2003",
+    "GioiTinh": true,
+    "Lop": "CTK43",
+    "SoCMND": "123456789",
+    "SoDT": "0901234567",
+    "DiaChi": "Đà Lạt",
+    "MonHocDK": [
+      "Mạng máy tính",
+      "Lập trình CSDL",
+      "Đồ án cơ sở"
+    ]
+  },
+  {
+    "MSSV": "2010003",
+    "TenLot": "Trần Thị",
+    "Ten": "Bình",
+    "NgaySinh": "15/02/2004",
+    "GioiTinh": false,
+    "Lop": "CTK45",
+    "SoCMND": "234567891",
+    "SoDT": "0912345678",
+    "DiaChi": "Bảo Lộc",
+    "MonHocDK": [
+      "Hệ điều hành",
+      "Phương pháp NCKH",
+      "Lập trình trên thiết bị di động",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2310002",
+    "TenLot": "Lê Hoàng",
+    "Ten": "Cường",
+    "NgaySinh": "20/11/2003",
+    "GioiTinh": true,
+    "Lop": "CTK48",
+    "SoCMND": "345678912",
+    "SoDT": "0923456789",
+    "DiaChi": "Đà Lạt",
+    "MonHocDK": [
+      "Lập trình mạng",
+      "Đồ án cơ sở",
+      "Lập trình trên thiết bị di động"
+    ]
+  },
+  {
+    "MSSV": "2110001",
+    "TenLot": "Phạm Gia",
+    "Ten": "Dung",
+    "NgaySinh": "12/09/2004",
+    "GioiTinh": false,
+    "Lop": "CTK46",
+    "SoCMND": "456789123",
+    "SoDT": "0934567890",
+    "DiaChi": "Nha Trang",
+    "MonHocDK": [
+      "Mạng máy tính",
+      "Hệ điều hành"
+    ]
+  },
+  {
+    "MSSV": "2610006",
+    "TenLot": "Hoàng Minh",
+    "Ten": "Em",
+    "NgaySinh": "05/03/2003",
+    "GioiTinh": true,
+    "Lop": "CTK46",
+    "SoCMND": "567890123",
+    "SoDT": "0945678901",
+    "DiaChi": "Đà Lạt",
+    "MonHocDK": [
+      "Phương pháp NCKH",
+      "Lập trình CSDL",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2010007",
+    "TenLot": "Đỗ Thị",
+    "Ten": "Hà",
+    "NgaySinh": "29/09/2025",
+    "GioiTinh": true,
+    "Lop": "CTK45",
+    "SoCMND": "234343423",
+    "SoDT": "2222222222",
+    "DiaChi": "dfsdf",
+    "MonHocDK": [
+      "Mạng máy tính",
+      "Hệ điều hành"
+    ]
+  }
+]
